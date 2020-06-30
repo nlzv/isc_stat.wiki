@@ -1,1 +1,1 @@
-linux specific stuff
+To collect linux level stat one is used some /proc files and optionally standard utilities vmstat,mpstat,iostat.
