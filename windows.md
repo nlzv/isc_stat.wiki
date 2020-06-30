@@ -1,0 +1,1 @@
+perftype command line utility is used to collect windows perf stat.
