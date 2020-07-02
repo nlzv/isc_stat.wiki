@@ -1,0 +1,1 @@
+[stat.csp](stat.csp) collecting csp server stat
