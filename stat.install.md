@@ -1,0 +1,6 @@
+stat package installation.  
+enable CACHELIB/IRISLIB database for R/W (^DATABASE terminal utility or system management portal).  
+download and import stat.install.MAC (src/stat.install.mac.udl) any way in %SYS namespace.   
+return CACHELIB/IRISLIB database to R/O back if it was before installation.   
+run do LoadGitZip^stat.install() in %SYS namespace.  
+cache version >= 2016.2 supports loading udl format. Yearly version should use xml format.    
