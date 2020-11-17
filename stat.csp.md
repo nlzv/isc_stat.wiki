@@ -27,3 +27,8 @@ do ^stat
 set where to put csp server stat log
 6) update runtime  
 in order runtime settings will be applied   
+
+**loading csp stat log file into SYSSTAT namespace**      
+do ^stat  -> 4) tools ->  7) load csp server stat (aka stat.csp) for SQL projection   
+After this sql for stat.cspAccessLog table might be used in %SYS namespace for csp server stat analyzing.   
+If csp stat logging occurs into db then SQL might be used immediately.   
