@@ -4,4 +4,4 @@ download and import stat.install.MAC (src/stat.install.mac.udl udl format or src
 return CACHELIB/IRISLIB database to R/O back if it was before installation.   
 run do LoadGitZip^stat.install() in %SYS namespace.  
 cache version >= 2016.2 supports udl format. Yearly version should use xml format.    
-Note: currently changing R/W R/O SYS database is not implemented so R/W is required during do LoafGitZip^stat.install() call.   
+Note: currently changing R/W R/O LIB database is not implemented so R/W is required during do LoadGitZip^stat.install() call.   
