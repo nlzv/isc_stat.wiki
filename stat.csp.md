@@ -16,3 +16,14 @@ uninstall restore old csp application event class and remove stat.csp routine ma
 
 stat.cspAccessLog is stat loaded (or stored immediately by option) into database (currently it is CACHE database but later it will be settings).  
 One of motivation is to use SQL for analyzing.
+
+**Full package installation**
+do ^stat
+3). edit config   
+10).  csp server stat ...  
+1) install or uninstall csp server stat support   
+3) csp log in file runtime=No  
+5) csp log in db runtime=no  
+set where to put csp server stat log
+6) update runtime  
+in order runtime settings will be applied   
