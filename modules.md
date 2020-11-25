@@ -5,3 +5,4 @@
 [stat.cpu.linux]() linux specific collecting cpu stat /proc/pid/schedstat   
 [stat.disk.linux](stat.disk.linux) linux specific collecting disk stat   
 [stat.unix.vmstat](stat.unix.vmstat) vmstat linux, aix   
+[stat.winnt.perf](stat.winnt.perf) collecting system stat for windows   
