@@ -8,7 +8,7 @@ d ^stat in %SYS namespace to run utility for config, tools, start and stop colle
 **edit config**   
 **log directory** set directory where all stuff be saved.   
 **stat interval**  sample rate, number of seconds.   
-**days to keep logs** days to keep stat per days archived in one zip file.    
+**days to keep logs** days to keep stat per day archived in one zip file.    
 **run stat monitor at cache startup automatically**
 start collecting stats when cache/iris is started.   
 shutdown of cache/iris ends up in stat shutdown too.   
