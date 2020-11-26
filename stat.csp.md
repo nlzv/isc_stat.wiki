@@ -1,8 +1,8 @@
 It collects isc server side stat during processing http request. Mechanism is based on EventClass of csp application.
 If there is old it is saved and called.
-It includes timestamp request processing start/end, performance stat Gloref,Tokens, if isc kernel version supports GloUpd, PhyRef,
-http request url,csp session. If platform allows then cpurun, cpurunq, timeslices. cpurun* in seconds with millisecond precision.
-Main purpose is analyzing performance problem. This is module might be used standalone. 
+Stats include timestamps request processing start/end, performance stat Gloref,Tokens, if isc kernel version supports GloUpd, PhyRef,
+http request url,csp session. For linux cpurun, cpurunq, timeslices. cpurun* in seconds with millisecond precision.
+Main purpose is performance problem analyze. This is module might be used standalone outside whole stat package. 
 
 **Standalone Installation**  
 load and compile sources stat.isc.class.udl stat.csp.inc.udl stat.cspAccessLog.class.xml stat.lib.mac.xml into %SYS namespace.  
