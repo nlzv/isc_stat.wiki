@@ -21,4 +21,4 @@ SYSTEM^%ZSTOP
  quit   
    
 **linux cpu stat /proc/stat=Yes** **linux disk stat /proc/diskstats=Yes**   
-collecting low level linux  stat when stat monitor started.   
+collecting low level linux stat when stat monitor starts.   
