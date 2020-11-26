@@ -22,8 +22,8 @@ do ^stat
 3). edit config    
 10).  csp server stat ...    
 1) install or uninstall csp server stat support   
-3) csp log in file runtime=No  
-5) csp log in db runtime=Bo  
+3) csp log in file runtime=No|Yes  
+5) csp log in db runtime=No|Yes  
 set where to put csp server stat log
 6) update runtime  
 in order runtime settings will be applied   
