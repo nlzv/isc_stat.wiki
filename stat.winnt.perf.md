@@ -9,6 +9,6 @@ But it is possible to supply alternate ms perfmon config file.
 Every line is name of metric in form type\name or type(instance)\name.   
 One is used english name of metrics i.e. those in codepage 437.   
 Back engine - typeperf command.   
-In order to collect ms perfmon cache/iris account service should be in policy
+In order to collect ms perfmon cache/iris account service should be in
 Local or Domain Policy -> User Rights Assignment -> Profile system performance.     
 LOCALSYSTEM internal account satisfies this by design.   
