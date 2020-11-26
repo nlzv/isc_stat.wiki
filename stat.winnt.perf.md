@@ -1,4 +1,4 @@
-stat.winnt.perf collecting windows system performance metrics.   
+stat.winnt.perf module collects ms windows system performance metrics.   
 
 d ^stat -> edit config -> ms system performance metrics  
 **run msperf config**    
