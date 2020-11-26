@@ -14,7 +14,7 @@ for details see documatic of stat.csp class.
 do ##class(stat.csp).uninstall()  
 uninstall restore old csp application event class and remove stat.csp routine mappings.  
 
-stat.cspAccessLog is stat loaded (or stored immediately by option) into database (currently it is CACHE database but later it will be settings).  
+stat.cspAccessLog is stat loaded (or stored immediately by option) into SYSSTAT namespace what you need to be created.  
 One of motivation is to use SQL for analyzing.
 
 **Full stat package installation**  
