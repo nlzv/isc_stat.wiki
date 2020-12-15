@@ -4,3 +4,4 @@ download and import stat.install.MAC (src/stat.install.mac.udl udl format or src
 return CACHELIB/IRISLIB database to R/O back if it was before installation.   
 run do LoadGitZip^stat.install() in %SYS namespace.  
 cache version >= 2016.2 supports udl format. Yearly version should use xml format.    
+Note: run do LoadGitZip^stat.install(,1) in %SYS namespace additionally update %Library.zip   
