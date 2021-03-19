@@ -10,3 +10,8 @@ Other way to load source.
 Downlowd zip from github. Unpack it to dir. load and compile ./src/stat.install.mac.[udl|xml].  
 do LoadDir^stat.install(dir,1)   
 It might be used if LoadGitZip has problem to download source from guthub.   
+
+
+Installiaton in one line from [[SergeyMi37|https://github.com/nlzv/isc_stat/commits?author=SergeyMi37]]   
+set $namespace="%SYS", name="DefaultSSL" do:'##class(Security.SSLConfigs).Exists(name) ##class(Security.SSLConfigs).Create(name) set url="https://raw.githubusercontent.com/nlzv/isc_stat/master/src/stat.install.mac.xml" Do ##class(%Net.URLParser).Parse(url,.comp) set ht = ##class(%Net.HttpRequest).%New(), ht.Server = comp("host"), ht.Port = 443, ht.Https=1, ht.SSLConfiguration=name, st=ht.Get(comp("path")) quit:'st $System.Status.GetErrorText(st) set xml=##class(%File).TempFilename("xml"), tFile = ##class(%Stream.FileBinary).%New(), tFile.Filename = xml do tFile.CopyFromAndSave(ht.HttpResponse.Data) do ht.%Close(), $system.OBJ.Load(xml,"ck") do ##class(%File).Delete(xml) do LoadGitZip^stat.install()
+set $namespace="%SYS", name="DefaultSSL" do:'##class(Security.SSLConfigs).Exists(name) ##class(Security.SSLConfigs).Create(name) set url="https://raw.githubusercontent.com/nlzv/isc_stat/master/src/stat.install.mac.xml" Do ##class(%Net.URLParser).Parse(url,.comp) set ht = ##class(%Net.HttpRequest).%New(), ht.Server = comp("host"), ht.Port = 443, ht.Https=1, ht.SSLConfiguration=name, st=ht.Get(comp("path")) quit:'st $System.Status.GetErrorText(st) set xml=##class(%File).TempFilename("xml"), tFile = ##class(%Stream.FileBinary).%New(), tFile.Filename = xml do tFile.CopyFromAndSave(ht.HttpResponse.Data) do ht.%Close(), $system.OBJ.Load(xml,"ck") do ##class(%File).Delete(xml) do LoadGitZip^stat.install()
