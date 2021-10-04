@@ -18,6 +18,19 @@ It might be used if LoadGitZip has problem to download source from github.
 It might be nuance here which might need to be fixed.  
 %Library.zip also needs to be loaded similar way. 
 
+In order to have stat package auto start/stop add code to %ZSTART/%ZSTOP routine  
+  
+%ZSTART  
+SYSTEM  
+ try { do startup^stat } catch { }  
+ quit  
+  
+%ZSTOP  
+SYSTEM  
+ try { do shutdown^stat } catch { }  
+ quit  
+
+
 How to uninstall?  
 While there is no do uninstall^stat.install but sources has stat.* prefix.  
 It will be done.  
