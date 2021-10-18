@@ -11,11 +11,11 @@ Installation:
  
 `SYSTEM^%ZSTART`   
 ` try { do ##class(stat.SystemPerformance).startup() }`  
-` catch { do $zu(9,"","stat.SystemPerformance $ZE="__$ZE) }`  
+` catch { do $zu(9,"","stat.SystemPerformance $ZE="_$ZE) }`  
 ` quit  `  
 `SYSTEM^%ZSTOP  `  
 `  try { do ##class(stat.SystemPerformance).stopdown() }`  
-`  catch { do $zu(9,"","stat.SystemPerformance $ZE="__$ZE) }`    
+`  catch { do $zu(9,"","stat.SystemPerformance $ZE="_$ZE) }`    
 ` quit`  
 
 
