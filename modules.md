@@ -6,3 +6,4 @@
 [stat.disk.linux](stat.disk.linux) linux specific collecting disk stat   
 [stat.unix.vmstat](stat.unix.vmstat) vmstat linux, aix   
 [stat.winnt.perf](stat.winnt.perf) collecting system stat for windows   
+[stat.SystemPerformance](stat.SystemPerformance) wrapper for cache pButtons or iris SystemPerformance  
