@@ -19,3 +19,6 @@ Installation:
 ` quit`  
 
 
+Collecting statistics  
+might be stoped at any time by do ##class(stat.SystemPerformance).stopdown()  
+might be resumed at aby time by do ##class(stat.SystemPerformance).startup()  
