@@ -23,4 +23,11 @@ Collecting statistics
 might be stoped at any time by do ##class(stat.SystemPerformance).stopdown()  
 might be resumed at aby time by do ##class(stat.SystemPerformance).startup()  
   
+Before first usage  
+do ##class(stat.SystemPerformance).installSystemTask()  
+to create default system task.  
+to remove system task  
+do ##class(stat.SystemPerformance).uninstallSystemTask()  
+Without appropriate system task existance  startup() and stopdown() doesn't work correctly.
+
 standalone module. Might be used separately without stat package.
