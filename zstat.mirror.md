@@ -18,6 +18,9 @@ It automatic start might be added on cache/iris start
 
 
 metrics  
-primary (server)   
+
+primary (server)  
+...  
 
 backup (client)  
+... 
