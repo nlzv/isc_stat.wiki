@@ -3,7 +3,11 @@ zstat.mirror monitoring performance between primary and backup mirror nodes.
   
 to start monitor  
 `start^zstat.monitor(delay=1,logdir="",optSwLog=1,optKeepDays=0)`  
-  
+delay time in seconds between 2 samples  
+logdir directory where to pur logs, default mgr subdirectory  
+optSwLog switch log per day  
+optKeepDays how many days to keep logs, '' or 0 forever  
+
 to stop monitor  
 `stop^zstat.monitor()`  
   
