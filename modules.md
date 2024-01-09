@@ -8,4 +8,5 @@
 [stat.winnt.perf](stat.winnt.perf) collecting system stat for windows   
 [stat.SystemPerformance](stat.SystemPerformance) wrapper for cache pButtons or iris SystemPerformance  
 [stat.tempdb](stat.tempdb) utility, calculation temporary globals sized  
+[zstat.mirror](zstat.mirror) mirror monitoring primary/backup  
 [RandomDBRead](stat.test.RandomDBRead) test disk read bandwidth on databases  
