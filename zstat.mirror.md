@@ -1,5 +1,5 @@
-zstat.mirror monitoring performance between primary and backup mirror nodes.
-source code is not provided.  
+zstat.mirror monitoring performance between primary and backup mirror nodes.  
+(source code is not provided)  
   
 to start monitor  
 `start^zstat.monitor(delay=1,logdir="",optSwLog=1,optKeepDays=0)`  
